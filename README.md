@@ -34,7 +34,8 @@
 ## Sample output
 <p align="center">
   <img src="https://i.imgur.com/Xi9JHsJ.png" width="200">
-  <img src="screenshots/tabs.png" width="200">
-  <img src="screenshots/detail.png" width="200">
-  <img src="screenshots/dialog.png" width="200">
+  <img src="https://i.imgur.com/L5RgYUf.png" width="200">
+  <img src="https://i.imgur.com/oTPnL2Z.png" width="200">
+  <img src="https://i.imgur.com/2ZoZsxH.png" width="200">
+  <img src="https://i.imgur.com/Ao2LpcJ.png" width="200">
 </p>
