@@ -33,9 +33,8 @@
 
 ## Sample output
 <p align="center">
-  <img src="screenshots/signup.png" width="200">
+  <img src="https://i.imgur.com/Xi9JHsJ.png" width="200">
   <img src="screenshots/tabs.png" width="200">
   <img src="screenshots/detail.png" width="200">
   <img src="screenshots/dialog.png" width="200">
 </p>
-EOF
