@@ -1,6 +1,4 @@
-cd ~/Pictures/campus_app
-cat > README.md << 'EOF'
-<h1 align="center">Campus App</h1>
+<h1 align="center">Forms and Navigation</h1>
 
 <p align="center">A Flutter app with a validated sign-up form, bottom tabs and a course list that opens a detail page.</p>
 
@@ -11,7 +9,7 @@ cat > README.md << 'EOF'
 </p>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/8c2c217d7bd6b177c12149a4b2921f00/4e3e095f686f9c60-65/s500x750/5a28bfaa3508b5fda1bff9988daf47217e773c33.gif" width="300">
+  <img src="https://media.tenor.com/EZy-3Txy0CwAAAAM/miku-miku-hatsune.gif" width="300">
 </p>
 
 ## Author
